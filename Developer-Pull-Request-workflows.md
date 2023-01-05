@@ -18,7 +18,7 @@
 * Did I describe the solution? This could be in NEWS.md as well, if you think the users need to know.
 * Did my solution include a new function? Did a write a unit test for that function?
 * Is there an opportunity to show a screenshot of the problem & solution? If so, please include it. It helps everyone’s comprehension of the problem and shows what you are observing first hand.
-* Did I run `run_dev.R` recently, so update any & all `.Rd` files?
+* Did I run `run_dev.R` recently, to update any & all `.Rd` files?
 * Are there any failed GitHub Actions workflows. If so, please resolve!
 * Are there any merge conflicts? Please resolve!
 * Did I assign a couple reviewers to the PR?
