@@ -1,0 +1,35 @@
+## Work on `devel` first:
+
+1. Make sure all final PRs are merged into `devel`
+1. Work on a new PR to the `devel` branch
+    * run `run_dev.R` to ensure all `.Rd` files are built
+    * increment the pkg version via `usethis::use_version()` using either "patch", "minor", or "major".
+    * make sure the `NEWS.md` file is up to date and reads clearly for users. Sometimes bullet points are written in a way that users wouldn't easily understand- try to correct those.
+    * Read through the `README` to see if any updates are needed
+    * update authorship
+    * make sure there are `testthat` tests for any new functions
+    * See `For CRAN` steps below
+    * `git push origin devel`
+1. submit PR to merge `devel` into `master` (if it doesn't already exist)
+1. Make sure all flavors of R-CMD-CHECK are passing
+    * Check all notes too. See if there is anything "new" you can get rid of
+1. assign a reviewer (or two) to find any issues. 
+ 
+
+## After merge into `master`:
+1. Verify everything looks good on the `{tidyCDISC}` [doc site](https://biogen-inc.github.io/tidyCDISC/). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
+1. Go back to the `devel` branch and run `usethis::use_version("dev")`, then run `git push origin devel`
+1. Open a new 'Next Release' PR that compares `devel` to `master`
+1. deploy a new demo version of the app to shinyapps.io
+1. create `cran_vxxx` branch based off `master`, used for submission. Any changes they request should be made on this branch.
+    * run `usethis::use_cran_comments(open = rlang::is_interactive())`
+    * When ready, submit to CRAN for the first time `devtools::release(check = FALSE, args = "--no-build-vignettes")`
+    * To re-submit, use `devtools::submit_cran()`
+
+## For CRAN
+This section is based off of [r-pkgs.org](https://r-pkgs.org/release.html) and [ThinkR's prep list](https://github.com/ThinkR-open/prepare-for-cran)
+1. Check for downstream dependencies using `usethis::use_revdep()`
+1. Update dependencies in DESCRIPTION using `attachment::att_amend_desc()`
+1. Check content of package for missing tags using `tags <- checkhelper::find_missing_tags(); View(tags)`
+1. check spelling with `spelling::spell_check_package()` and after making edits, add uncorrectable words to the wordlist with `spelling::update_wordlist()`
+1. Check URLs with `urlchecker::url_check()` and `urlchecker::url_update()`
