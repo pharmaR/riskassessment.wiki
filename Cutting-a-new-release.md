@@ -1,7 +1,7 @@
-## Work on `devel` first:
+## Work on `dev` first:
 
-1. Make sure all final PRs are merged into `devel`
-1. Work on a new PR to the `devel` branch
+1. Make sure all final PRs are merged into `dev`
+1. Work on a new PR to the `dev` branch
     * run `run_dev.R` to ensure all `.Rd` files are built
     * increment the pkg version via `usethis::use_version()` using either "patch", "minor", or "major".
     * make sure the `NEWS.md` file is up to date and reads clearly for users. Sometimes bullet points are written in a way that users wouldn't easily understand- try to correct those.
@@ -9,8 +9,8 @@
     * update authorship
     * make sure there are `testthat` tests for any new functions
     * See `For CRAN` steps below
-    * `git push origin devel`
-1. submit PR to merge `devel` into `master` (if it doesn't already exist)
+    * `git push origin dev`
+1. submit PR to merge `dev` into `master` (if it doesn't already exist)
 1. Make sure all flavors of R-CMD-CHECK are passing
     * Check all notes too. See if there is anything "new" you can get rid of
 1. assign a reviewer (or two) to find any issues. 
@@ -18,8 +18,8 @@
 
 ## After merge into `master`:
 1. Verify everything looks good on the `{riskassessment}` [doc site]([pharmar.github.io/riskassessment/](https://pharmar.github.io/riskassessment/)). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
-1. Go back to the `devel` branch and run `usethis::use_version("dev")`, then run `git push origin devel`
-1. Open a new 'Next Release' PR that compares `devel` to `master`
+1. Go back to the `dev` branch and run `usethis::use_version("dev")`, then run `git push origin dev`
+1. Open a new 'Next Release' PR that compares `dev` to `master`
 1. deploy a new demo version of the app to shinyapps.io
 1. create `cran_vxxx` branch based off `master`, used for submission. Any changes they request should be made on this branch.
     * run `usethis::use_cran_comments(open = rlang::is_interactive())`
