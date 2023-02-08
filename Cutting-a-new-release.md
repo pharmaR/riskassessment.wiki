@@ -17,7 +17,7 @@
  
 
 ## After merge into `master`:
-1. Verify everything looks good on the `{tidyCDISC}` [doc site](https://biogen-inc.github.io/tidyCDISC/). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
+1. Verify everything looks good on the `{riskassessment}` [doc site]([pharmar.github.io/riskassessment/](https://pharmar.github.io/riskassessment/)). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
 1. Go back to the `devel` branch and run `usethis::use_version("dev")`, then run `git push origin devel`
 1. Open a new 'Next Release' PR that compares `devel` to `master`
 1. deploy a new demo version of the app to shinyapps.io
