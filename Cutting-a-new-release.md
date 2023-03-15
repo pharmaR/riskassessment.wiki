@@ -9,6 +9,7 @@
     * update authorship
     * make sure there are `testthat` tests for any new functions
     * See `For CRAN` steps below
+    * remove `pre_auth_user` arg from `run_app()` in `dev/run_dev.R`
     * `git push origin dev`
 1. submit PR to merge `dev` into `master` (if it doesn't already exist)
 1. Make sure all flavors of R-CMD-CHECK are passing
