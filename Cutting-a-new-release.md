@@ -21,7 +21,10 @@
 1. Verify everything looks good on the `{riskassessment}` [doc site]([pharmar.github.io/riskassessment/](https://pharmar.github.io/riskassessment/)). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
 1. Go back to the `dev` branch and run `usethis::use_version("dev")`, then add `pre_auth_user` arg back into `run_app()` in `dev/run_dev.R`, THEN run `git push origin dev`
 1. Open a new 'Next Release' PR that compares `dev` to `master`
-1. deploy a new demo version of the app from the `demo-shinyapps.io` branch (after updating it with latest changes)
+1. Update the demo app
+    * Before updating the branch, checkout the `demo-shinyapps.io` branch and make a copy, naming it after the old app's version. For example, if the new release is `v0.1.1`, then save the previous deployed version (in this case it was `v0.1.1`) as `demo-shinyapps.io-v010`. Then deploy that version to shinyapps.io with the version number appended. For example, https://rinpharma.shinyapps.io/riskassessment_v010/
+    * Go back to the `demo-shinyapps.io` and merge it with `master` to get the recent changes. Resolve merge conflicts (if any) and delete the `credentials.sql` file before running `dev/run_dev.R` to make sure everything works. Deploy the new demo version of the app from the `demo-shinyapps.io` branch to shinyapps.io destination titled `riskassessment_test` and then test everything.
+    * If all is well, go ahead and publish to `riskassessment` and `risk_assessment` urls as well
 1. create `cran_vxxx` branch based off `master`, used for submission. Any changes they request should be made on this branch.
     * run `usethis::use_cran_comments(open = rlang::is_interactive())`
     * When ready, submit to CRAN for the first time `devtools::release(check = FALSE, args = "--no-build-vignettes")`
