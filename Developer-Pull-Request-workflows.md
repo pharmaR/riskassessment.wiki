@@ -19,7 +19,8 @@
 * Did I Increment the dev version using `usethis::use_version("dev")` and update the NEWS.md file with a bullet point or two describing the changes, linking to the GitHub issue when possible?
 * In the PR body, did I describe the problem or at least reference it using #? This info should be in NEWS.md as well.
 * Did I describe the solution? This could be in NEWS.md as well, if you think the users need to know.
-* Did my solution include a new function? Did I write a unit test for that function?
+* Did my solution include a new function? Did I write a unit test for that function? That's required!
+* Did my PR solve a known bug? Did you write a unit test to test that your solution solves the bug? That's required!
 * Is there an opportunity to show a screenshot of the problem & solution? If so, please include it. It helps everyone’s comprehension of the problem and shows what you are observing first hand.
 * Did I run `run_dev.R` recently, to update any & all `.Rd` files?
 * Are there any failed GitHub Actions workflows. If so, please resolve!
