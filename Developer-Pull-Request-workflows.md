@@ -25,8 +25,5 @@
 * Did I run `run_dev.R` recently, to update any & all `.Rd` files?
 * Are there any failed GitHub Actions workflows. If so, please resolve!
 * Are there any merge conflicts? Please resolve!
-* Did I assign a couple reviewers to the PR?
-    * If you feel someone would be a preferred reviewer for your PR, you can ask to look at it. Otherwise…
-    * Who created the issue? They would likely be a good reviewer.
-    * Otherwise, feel free to add 2-3 people with the hopes that one of them is free to give it a look.
-    * Note only 1 review is needed to merge (unless you or the group feels another is warranted)
+* If and only if all the above are complete... did I assign the appropriate reviewer(s) to the PR?
+    * This dev team leverages a "[PR review schedule](https://github.com/pharmaR/riskassessment/wiki/Developer-PR-Review-Scheduling)" where we rotate through pairs of developers to review each two week sprint cycle. Please read the linked wiki as it contains lots of logistical guidelines.
