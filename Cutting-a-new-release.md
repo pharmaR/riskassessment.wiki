@@ -9,7 +9,6 @@
     * update authorship
     * make sure there are `testthat` tests for any new functions
     * See `For CRAN` steps below
-    * remove `pre_auth_user` arg from `run_app()` in `dev/run_dev.R`
     * `git push origin dev`
 1. submit PR to merge `dev` into `master` (if it doesn't already exist)
 1. Make sure all flavors of R-CMD-CHECK are passing
@@ -19,7 +18,7 @@
 
 ## After merge into `master`:
 1. Verify everything looks good on the `{riskassessment}` [doc site]([pharmar.github.io/riskassessment/](https://pharmar.github.io/riskassessment/)). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
-1. Go back to the `dev` branch and run `usethis::use_version("dev")`, then add `pre_auth_user` arg back into `run_app()` in `dev/run_dev.R`, THEN run `git push origin dev`
+1. Go back to the `dev` branch and run `usethis::use_version("dev")`, then `git push origin dev`
 1. Open a new 'Next Release' PR that compares `dev` to `master`
 1. Update the demo app
     * Before updating the branch, checkout the `demo-shinyapps.io` branch and make a copy, naming it after the old app's version. For example, if the new release is `v0.1.1`, then save the previous deployed version (in this case it was `v0.1.1`) as `demo-shinyapps.io-v010`. Then deploy that version to shinyapps.io with the version number appended. For example, https://rinpharma.shinyapps.io/riskassessment_v010/
