@@ -4,9 +4,9 @@
     * when possible, name the branch with your initials and the GitHub issue number you plan to tackle. For example, to tackle issue 199, Aaron Clark would create a branch called `ac-199`.
     * It’s less preferred for you to fork the repo and submit a PR from a branch on your personal GitHub.
 * FYI - when we're ready to release a new version of the package, we'll merge `dev` into `master` and increment the version number to a new minor/major release.
-* On your PR that closes out the 2nd open issue that you've closed, add your info to the `DESCRIPTION` file with role [ctb] which stands for "contributor". You can update your role to [aut] which stands for "author" when you've completed all of the following achievements:
+* On your PR that closes out the 2nd open issue that you've closed, add your info to the `DESCRIPTION` file with role [ctb] which stands for "contributor". You can update your role to [aut] which stands for "author" when you've completed at least two of the following achievements:
   * Closed 6 open issues with PR's
-  * its been at least 6 months since your first commit & faithfully attending bi-weekly dev meetups
+  * its been at least 6 months since your first commit & faithfully attend bi-weekly dev meetups
   * have committed 1,000 lines of code
 * For a PR to be eligible for merge, you must have:
     * At least 1 review approval
