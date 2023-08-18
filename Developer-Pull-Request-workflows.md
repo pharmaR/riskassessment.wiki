@@ -22,6 +22,7 @@
 * Did my solution include a new function? Did I write a unit test for that function? That's required!
 * Did my PR solve a known bug? Did you write a unit test to test that your solution solves the bug? That's required!
 * Is there an opportunity to show a screenshot of the problem & solution? If so, please include it. It helps everyone’s comprehension of the problem and shows what you are observing first hand.
+* Did my PR result in changes to the database schema? Did I run `creating_testing_databases.R` in the `data-raw` folder? If not, please do. It keeps the testing databases current with the code base.
 * Did I run `run_dev.R` recently, to update any & all `.Rd` files?
 * Are there any failed GitHub Actions workflows. If so, please resolve!
 * Are there any merge conflicts? Please resolve!
