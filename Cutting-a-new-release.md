@@ -25,10 +25,6 @@
     * Before updating the branch, checkout the `demo-shinyapps.io` branch and make a copy, naming it after the old app's version. For example, if the new release is `v0.1.1`, then save the previous deployed version (in this case it was `v0.1.1`) as `demo-shinyapps.io-v010`. Then deploy that version to shinyapps.io with the version number appended. For example, https://rinpharma.shinyapps.io/riskassessment_v010/
     * Go back to the `demo-shinyapps.io` and merge it with `master` to get the recent changes. Resolve merge conflicts (if any) and delete the `credentials.sql` file before running `dev/run_dev.R` to make sure everything works. Deploy the new demo version of the app from the `demo-shinyapps.io` branch to shinyapps.io destination titled `riskassessment_test` and then test everything.
     * If all is well, go ahead and publish to `riskassessment` and `risk_assessment` urls as well
-1. create `cran_vxxx` branch based off `master`, used for submission. Any changes they request should be made on this branch.
-    * run `usethis::use_cran_comments(open = rlang::is_interactive())`
-    * When ready, submit to CRAN for the first time `devtools::release(check = FALSE, args = "--no-build-vignettes")`
-    * To re-submit, use `devtools::submit_cran()`
 
 ## For CRAN
 This section is based off of [r-pkgs.org](https://r-pkgs.org/release.html) and [ThinkR's prep list](https://github.com/ThinkR-open/prepare-for-cran)
