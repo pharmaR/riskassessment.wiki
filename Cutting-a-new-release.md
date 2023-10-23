@@ -15,7 +15,7 @@
 1. Make sure all flavors of R-CMD-CHECK are passing
     * Check all notes too. See if there is anything "new" you can get rid of
 1. assign a reviewer (or two) to find any issues. 
- 
+1. test a deployment to shinyapps.io. Perhaps make a copy of `demo-shinyapps.io`, call it `demo-shinyapps.io-vxxx` where xxx = the version number. Then merge in the `dev` branch. Deployment to RS connect may suffice too.
 
 ## After merge into `master`:
 1. Verify everything looks good on the `{riskassessment}` [doc site]([pharmar.github.io/riskassessment/](https://pharmar.github.io/riskassessment/)). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
