@@ -19,6 +19,7 @@
 
 ## After merge into `master`:
 1. Verify everything looks good on the `{riskassessment}` [doc site]([pharmar.github.io/riskassessment/](https://pharmar.github.io/riskassessment/)). Sometimes it doesn't! Note it may need ~ 5 mins after a merge to `master` before it updates too. Fix any issues that arise.
+1. [Tag a new release](https://github.com/pharmaR/riskassessment/releases/new), naming the tag using syntax `vX.X.X`. Generate automatic release notes, but copy/paste the new `NEWS.md` contents into the "What's New?" section and rename the auto-generated content to "PRs".
 1. Go back to the `dev` branch and run `usethis::use_version("dev")`, then `git push origin dev`
 1. Open a new 'Next Release' PR that compares `dev` to `master`
 1. Update the demo app
