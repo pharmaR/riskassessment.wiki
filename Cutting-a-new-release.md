@@ -9,7 +9,7 @@
     * update authorship
     * make sure there are `testthat` tests for any new functions
     * See `For CRAN` steps below
-    * update `manifest.json` using `rsconnect::writeManifest()`
+    * ~update `manifest.json` using `rsconnect::writeManifest()`~ ... No longer needed now that we have a GHA to update.
     * `git push origin dev`
 1. submit PR to merge `dev` into `master` (if it doesn't already exist)
 1. Make sure all flavors of R-CMD-CHECK are passing
